@@ -1,0 +1,18 @@
+[Unit]
+Description=Consent Camera Ops Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/consent-camera-ops/server
+Environment=OPS_SHARED_TOKEN=change-device-token
+Environment=OPS_ADMIN_TOKEN=change-admin-token
+ExecStart=/opt/consent-camera-ops/venv/bin/uvicorn app:app --host 0.0.0.0 --port 8000
+Restart=always
+RestartSec=3
+User=www-data
+Group=www-data
+
+[Install]
+WantedBy=multi-user.target

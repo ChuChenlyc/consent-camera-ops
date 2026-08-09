@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local configuration and secrets
+*.local.json
+appsettings.Production.json
+.env
+.env.*
+!.env.example
+
+# Logs and runtime captures
+*.log
+logs/
+captures/
+recordings/
